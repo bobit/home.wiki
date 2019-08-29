@@ -1,1 +1,1 @@
-Welcome to the demo-template docs!
+Welcome to the home docs!
